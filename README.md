@@ -30,13 +30,13 @@ The goal is to understand how AI-powered applications evolve from simple chatbot
 
 | Day | Topics & Activities | Status |
 |---|---|---|
-| Day 1 | LLM Integration, LangChain, Groq API, AI Bakery Assistant, Prompt Injection & AI Safety | ✅ Completed |
-| Day 2 | Groq API Integration, Prompt Engineering, Prompt Guard, Conversation Memory, Function Decorators, Function Calling & Error Handling | ✅ Completed |
-| Day 3 | Chatbot Development, Prompt Engineering, Conversation Memory, LangChain Chains, LCEL, Automated Testing, Error Handling & Introduction to Agents | ✅ Completed |
-| Day 4 | Tool Calling, AI Agents, Pydantic Validation, Google Sheets Integration, Order Management, Agent Workflows & Business Automation | ✅ Completed |
-| Day 5 | RAG, ChromaDB, Vector Databases, Semantic Search, FAQ Retrieval, Session-Based Memory, Multi-User Context & Custom Business Agents | ✅ Completed |
-| Day 6 | Intent Classification, LangGraph StateGraph, Nodes, Conditional Routing, Specialized Agents, RAG & Workflow Orchestration | ✅ Completed |
-| [Day 7](Day%20-%207/) | Knowledge Book Store in VS Code, Sales-to-Operations Handoffs, Pydantic Order Validation, Owner Approval with `interrupt` and `Command`, Checkpointing with `InMemorySaver` | ✅ Completed |
+| [Day 1](./Day%20-%201/) | LLM Integration, LangChain, Groq API, AI Bakery Assistant, Prompt Injection & AI Safety | ✅ Completed |
+| [Day 2](./Day%20-%202/) | Groq API Integration, Prompt Engineering, Prompt Guard, Conversation Memory, Function Decorators, Function Calling & Error Handling | ✅ Completed |
+| [Day 3](./Day%20-%203/) | Chatbot Development, Prompt Engineering, Conversation Memory, LangChain Chains, LCEL, Automated Testing, Error Handling & Introduction to Agents | ✅ Completed |
+| [Day 4](./Day%20-%204/) | Tool Calling, AI Agents, Pydantic Validation, Google Sheets Integration, Order Management, Agent Workflows & Business Automation | ✅ Completed |
+| [Day 5](./Day%20-%205/) | RAG, ChromaDB, Vector Databases, Semantic Search, FAQ Retrieval, Session-Based Memory, Multi-User Context & Custom Business Agents | ✅ Completed |
+| [Day 6](./Day%20-%206/) | Intent Classification, LangGraph StateGraph, Nodes, Conditional Routing, Specialized Agents, RAG & Workflow Orchestration | ✅ Completed |
+| [Day 7](./Day%20-%207/) | Knowledge Book Store in VS Code, Sales-to-Operations Handoffs, Pydantic Order Validation, Owner Approval with `interrupt` and `Command`, Checkpointing with `InMemorySaver` | ✅ Completed |
 
 ### 📚 Day 7 Project – Owner Approval for Book Orders
 
