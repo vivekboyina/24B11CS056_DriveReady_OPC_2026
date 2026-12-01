@@ -1,6 +1,0 @@
-.env
-credentials.json
-.venv/
-__pycache__/
-data/*.lock
-data/orders.csv
