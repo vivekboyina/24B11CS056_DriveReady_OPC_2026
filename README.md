@@ -43,7 +43,7 @@ The goal is to understand how AI-powered applications evolve from simple chatbot
 | [Day 5](./Day%20-%205/) | RAG, ChromaDB, Vector Databases, Semantic Search, FAQ Retrieval, Session-Based Memory, Multi-User Context & Custom Business Agents | ✅ Completed |
 | [Day 6](./Day%20-%206/) | Intent Classification, LangGraph StateGraph, Nodes, Conditional Routing, Specialized Agents, RAG & Workflow Orchestration | ✅ Completed |
 | [Day 7](./Day%20-%207/) | Knowledge Book Store, Sales-to-Operations Handoffs, Pydantic Order Validation, Human-in-the-Loop Approval, Interrupt and Resume, Checkpointing | ✅ Completed |
-| [Day 8](./Day%20-%208/) | Multi-Agent Systems, Supervisor Architecture, Sales, Marketing and Operations Agents, Persistent ChromaDB, Role Cards, State Contracts, Recursion Limits & Logging | ✅ Implemented |
+| [Day 8](./Day-8/) | Multi-Agent Systems, Supervisor Architecture, Sales, Marketing and Operations Agents, Persistent ChromaDB, Role Cards, State Contracts, Recursion Limits & Logging | ✅ Implemented |
 
 ---
 
